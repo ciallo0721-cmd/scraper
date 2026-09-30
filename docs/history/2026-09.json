@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-23",
+  "generated_at": "2026-09-30",
   "month": "2026-09",
   "season": "2026年9月 暑番",
   "season_en": "SUMMER 2026",
@@ -15,8 +15,8 @@
       "character": "シルフィエット、ルーデウス・グレイラット、エリス・ボレアス・グレイラット、ロキシー・ミグルディア、七星静香、ノルン・グレイラット",
       "author": "Studio Bind",
       "episodes": 14,
-      "status": "RELEASING",
-      "score": 85
+      "status": "FINISHED",
+      "score": 86
     },
     {
       "name": "スーパーの裏でヤニ吸うふたり",
@@ -27,19 +27,19 @@
       "character": "佐々木、山田、後藤、小畑、大野、前澤",
       "author": "Asahi Production",
       "episodes": 12,
-      "status": "RELEASING",
-      "score": 81
+      "status": "FINISHED",
+      "score": 82
     },
     {
       "name": "幼女戦記Ⅱ",
       "name_en": "Saga of Tanya the Evil Season 2",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-08",
-      "tag": "Action、Fantasy、Military、War、Religion、Female Protagonist、Rural",
+      "tag": "Action、Fantasy、Military、War、Religion、Female Protagonist、Politics",
       "character": "ターニャ・デグレチャフ、ハンス・フォン・ゼートゥーア、ヴィクトーリヤ・イヴァーノヴナ・セレブリャコーフ、エーリッヒ・フォン・レルゲン、クルト・フォン・ルーデルドルフ、サー・アイザック・ダスティン・ドレイク",
       "author": "NUT",
       "episodes": 12,
-      "status": "RELEASING",
+      "status": "FINISHED",
       "score": 80
     },
     {
@@ -47,12 +47,12 @@
       "name_en": "BLEACH: Thousand-Year Blood War - The Calamity",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-25",
-      "tag": "Action、Adventure、Supernatural、Shounen、Male Protagonist、Gods、Swordplay、War",
+      "tag": "Action、Adventure、Supernatural、Shounen、Male Protagonist、Gods、Ensemble Cast、Swordplay",
       "character": "黒崎一護、朽木ルキア、井上織姫、浦原喜助、日番谷冬獅郎、石田雨竜",
       "author": "PIERROT FILMS",
       "episodes": 10,
       "status": "RELEASING",
-      "score": 90
+      "score": 89
     },
     {
       "name": "ヤニねこ",
@@ -63,8 +63,8 @@
       "character": "佐藤ヤニ子、佐藤妹子、佐藤静江、越司丸益子、ゆるふわアナル天使ハメ子、西薫子",
       "author": "Bibury Animation Studios",
       "episodes": 12,
-      "status": "RELEASING",
-      "score": 67
+      "status": "FINISHED",
+      "score": 70
     },
     {
       "name": "BLACK TORCH",
@@ -83,7 +83,7 @@
       "name_en": "The Exiled Heavy Knight Knows How to Game the System",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-03",
-      "tag": "Action、Fantasy、Isekai、CGI、Reincarnation、Male Protagonist、Exiled",
+      "tag": "Action、Fantasy、Isekai、CGI、Exiled、Reincarnation、Male Protagonist",
       "character": "エルマ・エドヴァン、マリス・エドヴァン、ルーチェ・ルービス、アレス、テイル、受付嬢",
       "author": "GoHands",
       "episodes": 26,
@@ -95,7 +95,7 @@
       "name_en": "You and I Are Polar Opposites Season 2",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-05",
-      "tag": "Comedy、Drama、Romance、Slice of Life、Heterosexual、Ensemble Cast、Primarily Teen Cast、Iyashikei",
+      "tag": "Comedy、Drama、Romance、Slice of Life、Heterosexual、Ensemble Cast、Primarily Teen Cast、Coming of Age",
       "character": "鈴木みゆ、谷悠介、西奈津美、山田健太郎、東紫乃、平秀司",
       "author": "Lapin Track",
       "episodes": 13,
@@ -107,24 +107,24 @@
       "name_en": "Sparks of Tomorrow",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-05",
-      "tag": "Adventure、Comedy、Romance、Steampunk、Male Protagonist、Educational、Female Protagonist、Primarily Teen Cast",
+      "tag": "Adventure、Comedy、Romance、Steampunk、Ensemble Cast、Male Protagonist、Female Protagonist、Primarily Teen Cast",
       "character": "坂本喜八、百川稲子、三添洋輔、陸健吾、百川規子、坂本清六",
       "author": "Kyoto Animation",
       "episodes": 13,
-      "status": "RELEASING",
-      "score": 76
+      "status": "FINISHED",
+      "score": 74
     },
     {
       "name": "きみが死ぬまで恋をしたい",
       "name_en": "I Want to Love You Till Your Dying Day",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-07",
-      "tag": "Drama、Fantasy、Romance、Yuri、War、Tragedy、Primarily Female Cast、Magic",
+      "tag": "Drama、Fantasy、Romance、Yuri、War、Primarily Female Cast、Magic、Tragedy",
       "character": "トツキ・シーナ、カガリ・ミミ、リジィ・セイラン、モード・アリ、アンハルト・ハルフレズ、二ノ・エスタ",
       "author": "ROLL2",
       "episodes": 13,
-      "status": "RELEASING",
-      "score": 74
+      "status": "FINISHED",
+      "score": 75
     },
     {
       "name": "乙女ゲー世界はモブに厳しい世界です2",
@@ -135,8 +135,8 @@
       "character": "オリヴィア、リオン・フォウ・バルトファルト、アンジェリカ・ラファ・レッドグレイブ、マリエ・フォウ・ラーファン、ルクシオン、ユリウス・ラファ・ホルファート",
       "author": "ENGI",
       "episodes": 12,
-      "status": "RELEASING",
-      "score": 68
+      "status": "FINISHED",
+      "score": 69
     },
     {
       "name": "攻殻機動隊 THE GHOST IN THE SHELL",
@@ -175,18 +175,6 @@
       "score": 65
     },
     {
-      "name": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
-      "name_en": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-08-28",
-      "tag": "Mahou Shoujo、Magic、Female Protagonist、Primarily Female Cast、Philosophy、Witch",
-      "character": "鹿目まどか、暁美ほむら、巴マミ、美樹さやか、キュゥべぇ、佐倉杏子",
-      "author": "Shaft",
-      "episodes": 1,
-      "status": "FINISHED",
-      "score": 83
-    },
-    {
       "name": "透明な夜に駆ける君と、目に見えない恋をした。",
       "name_en": "Love Unseen Beneath the Clear Night Sky",
       "date": "2026年9月 暑番",
@@ -199,28 +187,52 @@
       "score": 83
     },
     {
-      "name": "クレバテスⅡ-魔獣の王と偽りの勇者伝承-",
-      "name_en": "Clevatess Season 2",
+      "name": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+      "name_en": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "date": "2026年9月 暑番",
-      "start_date": "2026-07-08",
-      "tag": "Action、Drama、Fantasy、Medieval、Magic、School、Female Protagonist、Monster Boy",
-      "character": "アリシア、クレン、ルナ、ネルル、ナイエ・シフォンリッツ、ロッド",
-      "author": "Lay-duce",
-      "episodes": 13,
-      "status": "RELEASING",
-      "score": 76
+      "start_date": "2026-08-28",
+      "tag": "Mahou Shoujo、Magic、Female Protagonist、Primarily Female Cast、Philosophy、Witch",
+      "character": "鹿目まどか、暁美ほむら、巴マミ、美樹さやか、キュゥべぇ、佐倉杏子",
+      "author": "Shaft",
+      "episodes": 1,
+      "status": "FINISHED",
+      "score": 83
     },
     {
       "name": "片田舎のおっさん、剣聖になるII",
       "name_en": "From Old Country Bumpkin to Master Swordsman II",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-08",
-      "tag": "Action、Adventure、Comedy、Fantasy、Male Protagonist、Teacher、Swordplay、School",
+      "tag": "Action、Adventure、Comedy、Fantasy、Male Protagonist、Teacher、Swordplay",
       "character": "ベリル・ガーデナント、フィッセル・ハーベラー、アリューシア・シトラス、クルニ・クルーシエル、スレナ・リサンデラ、ルーシー・ダイアモンド",
       "author": "Hayabusa Film、Passione",
       "episodes": 12,
-      "status": "RELEASING",
-      "score": 70
+      "status": "FINISHED",
+      "score": 72
+    },
+    {
+      "name": "クレバテスⅡ-魔獣の王と偽りの勇者伝承-",
+      "name_en": "Clevatess Season 2",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-07-08",
+      "tag": "Action、Drama、Fantasy、Medieval、Magic、Female Protagonist、School、Monster Boy",
+      "character": "アリシア、クレン、ルナ、ネルル、マルゴ・グレンフォール、ドレル",
+      "author": "Lay-duce",
+      "episodes": 13,
+      "status": "FINISHED",
+      "score": 76
+    },
+    {
+      "name": "ふつつかな悪女ではございますが ~雛宮蝶鼠とりかえ伝~",
+      "name_en": "Though I Am an Inept Villainess",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-07-12",
+      "tag": "Drama、Fantasy、Romance、Body Swapping、Female Protagonist、Royal Affairs、Villainess、Ancient China",
+      "character": "黄玲琳、朱慧月、詠尭明、黄絹秀、辰宇、莉莉",
+      "author": "Doga Kobo",
+      "episodes": 11,
+      "status": "FINISHED",
+      "score": 80
     },
     {
       "name": "才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました",
@@ -247,16 +259,16 @@
       "score": 84
     },
     {
-      "name": "ふつつかな悪女ではございますが ~雛宮蝶鼠とりかえ伝~",
-      "name_en": "Though I Am an Inept Villainess",
+      "name": "ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する～ 2nd Season",
+      "name_en": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing Season 2",
       "date": "2026年9月 暑番",
-      "start_date": "2026-07-12",
-      "tag": "Drama、Fantasy、Romance、Body Swapping、Female Protagonist、Ancient China、Royal Affairs、Villainess",
-      "character": "黄玲琳、朱慧月、詠尭明、黄絹秀、辰宇、莉莉",
-      "author": "Doga Kobo",
-      "episodes": 11,
+      "start_date": "2026-07-04",
+      "tag": "Action、Adventure、Fantasy、Medieval、Primarily Child Cast、Isekai、Creature Taming、Male Protagonist",
+      "character": "アレン、セシル・グランヴェル、クレナ、ドゴラ、マッシュ、テレシア",
+      "author": "Yokohama Animation Lab",
+      "episodes": 13,
       "status": "FINISHED",
-      "score": 80
+      "score": 72
     },
     {
       "name": "ぐらんぶる Season 3",
@@ -283,18 +295,6 @@
       "score": 68
     },
     {
-      "name": "ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する～ 2nd Season",
-      "name_en": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing Season 2",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-07-04",
-      "tag": "Action、Adventure、Fantasy、Medieval、Primarily Child Cast、Isekai、Creature Taming、Male Protagonist",
-      "character": "アレン、セシル・グランヴェル、クレナ、ドゴラ、マッシュ、テレシア",
-      "author": "Yokohama Animation Lab",
-      "episodes": 13,
-      "status": "RELEASING",
-      "score": 71
-    },
-    {
       "name": "ここは俺に任せて先に行けと言ってから１０年がたったら伝説になっていた。",
       "name_en": "I Became a Legend After My 10 Year-Long Last Stand",
       "date": "2026年9月 暑番",
@@ -311,7 +311,7 @@
       "name_en": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You Season 3",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-05",
-      "tag": "Comedy、Ecchi、Romance、Female Harem、Polyamorous、Meta、Slapstick、Primarily Female Cast",
+      "tag": "Comedy、Ecchi、Romance、Female Harem、Polyamorous、Slapstick、Primarily Female Cast、Primarily Teen Cast",
       "character": "愛城恋太郎、花園羽香里、院田唐音、好本静、栄逢凪乃、薬膳楠莉",
       "author": "Bibury Animation Studios",
       "episodes": 12,
@@ -352,7 +352,7 @@
       "author": "Kinema Citrus",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 77
+      "score": 76
     },
     {
       "name": "領民0人スタートの辺境領主様",
@@ -364,19 +364,7 @@
       "author": "animation studio42",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 67
-    },
-    {
-      "name": "世界最強の後衛 ～迷宮国の新人探索者～",
-      "name_en": "The World's Strongest Rearguard",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-07-05",
-      "tag": "Action、Adventure、Fantasy、Isekai、Female Harem、Nudity",
-      "character": "アリヒト＝アトベ、五十嵐鏡香、テレジア、スズナ、エリーティア、メリッサ",
-      "author": "Maho Film",
-      "episodes": 12,
-      "status": "FINISHED",
-      "score": 56
+      "score": 68
     },
     {
       "name": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
@@ -391,6 +379,18 @@
       "score": 75
     },
     {
+      "name": "世界最強の後衛 ～迷宮国の新人探索者～",
+      "name_en": "The World's Strongest Rearguard",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-07-05",
+      "tag": "Action、Adventure、Fantasy、Isekai、Female Harem、Nudity",
+      "character": "アリヒト＝アトベ、五十嵐鏡香、テレジア、スズナ、エリーティア、メリッサ",
+      "author": "Maho Film",
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 57
+    },
+    {
       "name": "逃げ上手の若君 第二期",
       "name_en": "The Elusive Samurai Season 2",
       "date": "2026年9月 暑番",
@@ -403,6 +403,18 @@
       "score": 76
     },
     {
+      "name": "花織さんは転生しても喧嘩がしたい",
+      "name_en": "Hanaori-san Still Wants to Fight in the Next Life",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-07-12",
+      "tag": "Comedy、Romance、Supernatural、Reverse Isekai、Parody、Heterosexual、Age Gap、Reincarnation",
+      "character": "花織ミーティア、鳴神流星、永守茉莉花、皐月まこ、倉石摩那、多岐川眠兎",
+      "author": "LIDENFILMS",
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 72
+    },
+    {
       "name": "最強出涸らし皇子の暗躍帝位争い 無能を演じるSSランク皇子は皇位継承戦を影から支配する",
       "name_en": "The Insipid Prince's Furtive Grab for the Throne",
       "date": "2026年9月 暑番",
@@ -412,26 +424,14 @@
       "author": "Maho Film",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 62
-    },
-    {
-      "name": "花織さんは転生しても喧嘩がしたい",
-      "name_en": "Hanaori-san Still Wants to Fight in the Next Life",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-07-12",
-      "tag": "Comedy、Romance、Supernatural、Reverse Isekai、Parody、Heterosexual、Age Gap、Reincarnation",
-      "character": "花織ミーティア、鳴神流星、永守茉莉花、皐月まこ、倉石摩那、多岐川眠兎",
-      "author": "LIDENFILMS",
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 69
+      "score": 63
     },
     {
       "name": "ブチ切れ令嬢は報復を誓いました。　～魔導書の力で祖国を叩き潰します～",
       "name_en": "A Livid Lady’s Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-06",
-      "tag": "Drama、Fantasy、Female Protagonist、Villainess、Exiled、Revenge、Gore",
+      "tag": "Drama、Fantasy、Female Protagonist、Villainess、Revenge、Exiled、Gore",
       "character": "エリザベート・レイストン、ミレイ・カタリア、ルノア・カールトン、ミーシャ・テイル、ルーカス・レブリック、フリード・ハルドリア",
       "author": "Studio Comet",
       "episodes": 12,
@@ -515,7 +515,7 @@
       "name_en": "My Hero Academia: I am a hero too",
       "date": "2026年9月 暑番",
       "start_date": "2026-08-03",
-      "tag": "Fantasy、Music、Slice of Life、Urban Fantasy、Female Protagonist、Band、Urban、Primarily Adult Cast",
+      "tag": "Fantasy、Music、Slice of Life、Female Protagonist、Urban Fantasy、Band、Primarily Adult Cast、Urban",
       "character": "壊理、爆豪勝己、緑谷出久、轟焦凍、麗日お茶子、蛙吹梅雨",
       "author": "未知",
       "episodes": 1,
@@ -568,19 +568,19 @@
       "author": "EMT Squared",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 62
+      "score": 63
     },
     {
       "name": "令和のダラさん",
       "name_en": "Dara-san of the Reiwa Era",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-02",
-      "tag": "Comedy、Horror、Supernatural、Youkai、Monster Girl、Crossdressing、Tomboy、Femboy",
+      "tag": "Comedy、Horror、Supernatural、Youkai、Curses、Monster Girl、Crossdressing、Tomboy",
       "character": "ダラさん、三十木谷日向、三十木谷薫、三十木谷兵吾、三十木谷千夜、三十木谷ウィリアム",
       "author": "Asahi Production",
       "episodes": 13,
-      "status": "RELEASING",
-      "score": 66
+      "status": "FINISHED",
+      "score": 72
     },
     {
       "name": "「きみを愛する気はない」と言った次期公爵様がなぜか溺愛してきます",
@@ -599,12 +599,24 @@
       "name_en": "My Stepmother and Stepsisters Aren’t Wicked",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-08",
-      "tag": "Comedy、Slice of Life、Adoption、Ojou-sama、Iyashikei、Female Protagonist、Primarily Female Cast",
+      "tag": "Comedy、Slice of Life、Adoption、Family Life、Cute Girls Doing Cute Things、Ojou-sama、Female Protagonist",
       "character": "鴻蔵美冶、鴻蔵まりか、鴻蔵ありさ、鴻蔵てる、グングニル、鴻蔵弥栄子",
       "author": "NEWON",
-      "episodes": null,
-      "status": "RELEASING",
-      "score": 64
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 68
+    },
+    {
+      "name": "これ描いて死ね",
+      "name_en": "Draw This, Then Die!",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-07-03",
+      "tag": "Comedy、Slice of Life、Writing、Drawing、Primarily Female Cast、Female Protagonist、Teacher",
+      "character": "安海相、手島零、赤福幸、藤森心、石龍光、へびちか先生",
+      "author": "Shin-Ei Animation",
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 80
     },
     {
       "name": "死亡遊戯で飯を食う。44:CLOUDY BEACH",
@@ -619,23 +631,11 @@
       "score": 70
     },
     {
-      "name": "これ描いて死ね",
-      "name_en": "Draw This, Then Die!",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-07-03",
-      "tag": "Comedy、Slice of Life、Writing、Primarily Female Cast、Drawing、Otaku Culture、Female Protagonist",
-      "character": "安海相、手島零、赤福幸、藤森心、石龍光、へびちか先生",
-      "author": "Shin-Ei Animation",
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 78
-    },
-    {
       "name": "鉄鍋のジャン！",
       "name_en": "Iron Wok Jan!",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-05",
-      "tag": "Action、Psychological、Food、Restaurant、Anti-Hero、Male Protagonist、Shounen",
+      "tag": "Action、Psychological、Anti-Hero、Food、Restaurant、Male Protagonist、Shounen",
       "character": "秋山醤、五番町霧子、ナレーター、小此木タカオ、大谷日堂、セレーヌ楊",
       "author": "TROYCA",
       "episodes": 12,
@@ -652,14 +652,14 @@
       "author": "Tatsunoko Production",
       "episodes": 24,
       "status": "RELEASING",
-      "score": 61
+      "score": 62
     },
     {
       "name": "うちの弟どもがすみません",
       "name_en": "Please Excuse My Younger Brothers",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-04",
-      "tag": "Comedy、Romance、Slice of Life、Shoujo、Heterosexual、Family Life、Female Protagonist、Inseki",
+      "tag": "Comedy、Romance、Slice of Life、Shoujo、Heterosexual、Family Life、Inseki、Female Protagonist",
       "character": "成田糸、成田源、成田柊、成田類、成田洛、成田さほ",
       "author": "Lay-duce",
       "episodes": 24,
@@ -687,8 +687,8 @@
       "character": "鶴巻瑞佳、川澄桜翔、吾野伊万里、五十土五十鈴、由良葵、由良茜",
       "author": "A-1 Pictures、Psyde Kick Studio",
       "episodes": 13,
-      "status": "RELEASING",
-      "score": 71
+      "status": "FINISHED",
+      "score": 73
     },
     {
       "name": "モブサイコ100 10周年記念特別映像",
@@ -715,18 +715,6 @@
       "score": 58
     },
     {
-      "name": "メビウス・ダスト",
-      "name_en": "Mebius Dust",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-07-09",
-      "tag": "Action、Supernatural、Super Power",
-      "character": "白鳥織花、松明 新樹、松明ステラ、曳波櫂、五空照星、湯田真理",
-      "author": "Doga Kobo",
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 48
-    },
-    {
       "name": "バンドリ！ ゆめ∞みた",
       "name_en": "BanG Dream! YUME∞MITA",
       "date": "2026年9月 暑番",
@@ -737,6 +725,30 @@
       "episodes": 13,
       "status": "FINISHED",
       "score": 75
+    },
+    {
+      "name": "メビウス・ダスト",
+      "name_en": "Mebius Dust",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-07-09",
+      "tag": "Action、Supernatural、Super Power",
+      "character": "白鳥織花、松明 新樹、松明ステラ、曳波櫂、五空照星、湯田真理",
+      "author": "Doga Kobo",
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 48
+    },
+    {
+      "name": "株式会社マジルミエ 第2期",
+      "name_en": "Magilumiere Magical Girls Inc. Season 2",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-07-05",
+      "tag": "Action、Comedy、Fantasy、Mahou Shoujo、Shounen、Urban Fantasy、Magic、Work",
+      "character": "桜木カナ、越谷仁美、重本浩司、翠川楓、二子山和央、葵リリー",
+      "author": "J.C.STAFF",
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 67
     },
     {
       "name": "花ざかりの君たちへ 第2期",
@@ -751,18 +763,6 @@
       "score": 71
     },
     {
-      "name": "株式会社マジルミエ 第2期",
-      "name_en": "Magilumiere Magical Girls Inc. Season 2",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-07-05",
-      "tag": "Action、Comedy、Fantasy、Mahou Shoujo、Shounen、Urban Fantasy、Magic、Work",
-      "character": "桜木カナ、越谷仁美、重本浩司、翠川楓、二子山和央、葵リリー",
-      "author": "J.C.STAFF",
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 64
-    },
-    {
       "name": "岩元先輩ノ推薦",
       "name_en": "Recommendations from Iwamoto-Senpai",
       "date": "2026年9月 暑番",
@@ -772,7 +772,7 @@
       "author": "Studio DEEN",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 53
+      "score": 54
     },
     {
       "name": "君と花火と約束と",
@@ -784,7 +784,7 @@
       "author": "SynergySP、The Answer Studio",
       "episodes": 1,
       "status": "FINISHED",
-      "score": null
+      "score": 55
     },
     {
       "name": "レッツゴー怪奇組",
@@ -795,8 +795,8 @@
       "character": "主人公、メチャ子、呪いの人形、シュラ子、ドッペルゲンガー、ゆきんこ",
       "author": "C-Station",
       "episodes": 12,
-      "status": "RELEASING",
-      "score": 56
+      "status": "FINISHED",
+      "score": 63
     },
     {
       "name": "文豪ストレイドッグス わん！２",
@@ -820,7 +820,7 @@
       "author": "Production I.G",
       "episodes": 8,
       "status": "FINISHED",
-      "score": 68
+      "score": 69
     },
     {
       "name": "アズールレーン びそくぜんしんっ！にっ！！",
@@ -835,6 +835,18 @@
       "score": 65
     },
     {
+      "name": "我々は宇宙人",
+      "name_en": "Wareware wa Uchuujin",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-09-25",
+      "tag": "Drama、Coming of Age",
+      "character": "つばさ、暁太郎、バタ原、小夏",
+      "author": "NOTHING NEW、Miyu Productions",
+      "episodes": 1,
+      "status": "FINISHED",
+      "score": null
+    },
+    {
       "name": "最終楽章 響け！ユーフォニアム後編",
       "name_en": "Saishuu Gakushou Hibike! Euphonium - Kouhen",
       "date": "2026年9月 暑番",
@@ -844,19 +856,7 @@
       "author": "Kyoto Animation",
       "episodes": 1,
       "status": "FINISHED",
-      "score": 67
-    },
-    {
-      "name": "我々は宇宙人",
-      "name_en": "Wareware wa Uchuujin",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-09-25",
-      "tag": "Drama、Coming of Age",
-      "character": "つばさ、暁太郎、バタ原、小夏",
-      "author": "NOTHING NEW、Miyu Productions",
-      "episodes": 1,
-      "status": "NOT_YET_RELEASED",
-      "score": null
+      "score": 69
     },
     {
       "name": "身代わり令嬢を救ったのは冷酷無慈悲な氷の王子の愛でした",
@@ -868,7 +868,7 @@
       "author": "Imageworks Studio、Imagica Infos",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 51
+      "score": 53
     },
     {
       "name": "パーフェクトアディクション",
@@ -878,9 +878,9 @@
       "tag": "Drama、Romance、Boys' Love",
       "character": "高槻冴、久慈明仁",
       "author": "Imagica Infos、Imageworks Studio",
-      "episodes": null,
-      "status": "RELEASING",
-      "score": 54
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 57
     },
     {
       "name": "映画ちいかわ 人魚の島のひみつ",
@@ -904,17 +904,17 @@
       "author": "CUE",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 59
+      "score": 63
     },
     {
       "name": "サンダー３",
       "name_en": "Thunder 3",
       "date": "2026年9月 暑番",
       "start_date": "2026-07-09",
-      "tag": "Adventure、Drama、Sci-Fi、Shounen、Primarily Child Cast、Male Protagonist、CGI、Primarily Male Cast",
+      "tag": "Adventure、Drama、Sci-Fi、CGI、Shounen、Full CGI",
       "character": "ぴょんたろう、つばめ、ひろし、ふたば、ドク、田代涼花",
       "author": "UNEND",
-      "episodes": null,
+      "episodes": 12,
       "status": "RELEASING",
       "score": 52
     },
@@ -928,7 +928,7 @@
       "author": "Sunrise",
       "episodes": 12,
       "status": "FINISHED",
-      "score": 55
+      "score": 56
     },
     {
       "name": "しらぬひ",
@@ -955,6 +955,18 @@
       "score": 52
     },
     {
+      "name": "ごーすと・みーつ・ぎゃる！",
+      "name_en": "Ghost Meets Gal!",
+      "date": "2026年9月 暑番",
+      "start_date": "2026-09-05",
+      "tag": "Comedy、Fantasy、Gyaru、Ghost、Primarily Female Cast",
+      "character": "サンティ、ルブナ",
+      "author": "AtoriE",
+      "episodes": null,
+      "status": "RELEASING",
+      "score": null
+    },
+    {
       "name": "サイボーグ009 ネメシス",
       "name_en": "Cyborg 009: Nemesis",
       "date": "2026年9月 暑番",
@@ -974,9 +986,9 @@
       "tag": "Comedy、Fantasy、Chibi",
       "character": "ターニャ・デグレチャフ、ヴィリバルト・ケーニッヒ、ライナー・ノイマン、マテウス・ヨハン・ヴァイス",
       "author": "Studio PuYUKAI",
-      "episodes": null,
-      "status": "RELEASING",
-      "score": 53
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 58
     },
     {
       "name": "魔女の谷の夜",
@@ -988,18 +1000,6 @@
       "author": "Studio Ghibli",
       "episodes": 1,
       "status": "FINISHED",
-      "score": null
-    },
-    {
-      "name": "ごーすと・みーつ・ぎゃる！",
-      "name_en": "Ghost Meets Gal!",
-      "date": "2026年9月 暑番",
-      "start_date": "2026-09-05",
-      "tag": "Comedy、Fantasy、Gyaru、Ghost、Primarily Female Cast",
-      "character": "サンティ、ルブナ",
-      "author": "AtoriE",
-      "episodes": null,
-      "status": "RELEASING",
       "score": null
     },
     {
@@ -1094,8 +1094,8 @@
       "tag": "Dinosaurs、Kids、Primarily Child Cast、Educational",
       "character": "北谷テトリ、中里カンナ、ディノ、子供D",
       "author": "Shogakukan Music & Digital Entertainment",
-      "episodes": null,
-      "status": "RELEASING",
+      "episodes": 12,
+      "status": "FINISHED",
       "score": null
     },
     {
@@ -1176,10 +1176,10 @@
       "date": "2026年9月 暑番",
       "start_date": "2026-09-07",
       "tag": "Slice of Life、Animals",
-      "character": "カラカラ",
+      "character": "カラカラ、パモ",
       "author": "未知",
       "episodes": 4,
-      "status": "RELEASING",
+      "status": "FINISHED",
       "score": null
     },
     {
